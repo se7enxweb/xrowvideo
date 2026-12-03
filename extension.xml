@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrow Video Extension</name>
-        <version>1.0</version>
+        <version>3.0.6</version>
+        <status>community</status>
         <copyright>Copyright (C) 2012 xrow GmbH</copyright>
         <author>Georg Franz</author>
         <license>GPL License</license>

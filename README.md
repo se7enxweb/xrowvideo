@@ -6,3 +6,5 @@ Reference guide on encoding
 
 https://trac.ffmpeg.org/wiki/Encode/H.264
 https://trac.ffmpeg.org/wiki/Encode/VP8
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
