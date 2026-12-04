@@ -190,7 +190,7 @@ class xrowMedia
                     $file->fetch();
                 }
 
-                if ( $filePath{0} != '/' )
+                if ( $filePath[0] != '/' )
                 {
                     $docRoot = eZSys::rootDir();
                     $filePath = $docRoot . DIRECTORY_SEPARATOR . $filePath;
@@ -505,7 +505,7 @@ class xrowMedia
                 $file->fetch();
             }
             
-            if ( $filePath{0} != '/' )
+            if ( $filePath[0] != '/' )
             {
                 $mfilePath = $docRoot . DIRECTORY_SEPARATOR . $filePath;
                 $mfilePath = str_replace( array( "/", "\\" ), array( DIRECTORY_SEPARATOR, DIRECTORY_SEPARATOR ), $mfilePath );

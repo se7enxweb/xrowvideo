@@ -89,7 +89,7 @@ while( true )
                         $filePath = $binary->filePath();
                         $file = eZClusterFileHandler::instance(  $filePath );
                         $file->fetch();
-                        if ( $filePath{0} != '/' )
+                        if ( $filePath[0] != '/' )
                         {
                             $filePath = str_replace( array( "/", "\\" ), array( DIRECTORY_SEPARATOR, DIRECTORY_SEPARATOR ), $filePath );
                         }
